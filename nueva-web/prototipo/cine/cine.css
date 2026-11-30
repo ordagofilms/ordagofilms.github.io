@@ -305,7 +305,7 @@
   background: linear-gradient(transparent, #000d);
 }
 .services-reel { margin: 1.5rem var(--gutter) 2.5rem max(var(--gutter), var(--fade)); }
-.services-reel p { width: min(100%, 60rem); text-align: justify; }
+#reel-servicios-desc { width: min(100%, 60rem) !important; max-width: none !important; text-align: justify !important; }
 .services-reel summary { width: fit-content; cursor: pointer; }
 .services-reel video { display: block; margin-top: 1rem; width: min(100%, 60rem); border-radius: .85rem; }
 .service-page { padding: clamp(1.25rem, 4vw, 4rem) 0; }
