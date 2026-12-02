@@ -32,6 +32,13 @@ const projects = [
     frames: ['jaen-frame.webp', 'jaen-detalle.webp'], teaserStill: 'jaen-teaser.webp',
   },
   {
+    id: 'ausencia', slug: 'ausencia', title: 'Ausencia', poster: 'ausencia-cartel.webp',
+    description: 'Felisa acaba de enviudar y lo único que quiere es recuperar, poco a poco, su espacio y su calma. Un día sin previo aviso llega a su casa un robot idéntico a su difunto marido: su hija lo ha contratado para ayudarla con el duelo.',
+    year: 2025, duration: '10 min', genre: 'Drama', directors: 'Bruno Rodríguez',
+    cast: 'Magdalena Jiménez y Julio Orden',
+    frames: ['ausencia-2.webp', 'ausencia-3.webp', 'ausencia-4.webp'], teaserStill: 'ausencia-1.webp',
+  },
+  {
     id: 'ana', slug: 'ana', title: 'ANA', poster: 'ana-ordago.jpg', year: 2025, duration: '11 min', genre: 'Documental',
     directors: 'Andrés Gese y Mario Martín',
     description: 'Ana Robisco es una joven de 24 años que trabaja de au pair en Italia. Después de una adolescencia difícil, le ha surgido la oportunidad de mandar su mensaje a través de la música.',
