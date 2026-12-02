@@ -3,7 +3,7 @@ const projects = [
     id: 'vigilia', slug: 'vigilia', title: 'Vigilia', poster: 'vigilia-v3.webp', titleArt: 'vigilia-titulo.svg',
     description: 'Invierno de 1891, dos guardias civiles siguen el rastro de un hombre desaparecido en el bosque. Extraños dibujos, llantos fantasmales y visiones de otra vida arrastrarán a uno de los agentes hacia un misterioso pueblo donde tendrá que enfrentarse a su verdadero pasado.',
     cast: 'José Luis Hijón, Milo Taboada, Lidia Moreno',
-    directors: 'Ivan Dimitrov', year: 2026, genre: 'Thriller - drama de época - terror', status: 'En pre-producción',
+    directors: 'Ivan Dimitrov', year: 2027, genre: 'Thriller - drama de época - terror', status: 'En pre-producción',
     producers: 'Aparat Films · PuroCuento Films · La Palomitera · Sunflower Pictures · Órdago Films',
     frames: ['vigilia-frame.webp', 'vigilia-detalle.webp'], teaserStill: 'vigilia-detalle.webp',
   },
