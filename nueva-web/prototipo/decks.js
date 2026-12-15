@@ -1,3 +1,50 @@
+// Shuffle the supplied illustrated backs by category, without changing the card faces or labels.
+{
+  const artwork = ['fotografia', 'guion', 'montaje', 'camara', 'produccion'];
+  const assetBase = new URL('assets/card-backs/', document.currentScript.src);
+  const bags = { rojo: [], azul: [] };
+  const last = {};
+  const nextDesign = colour => {
+    const bag = bags[colour];
+    if (!bag.length) {
+      bag.push(...artwork);
+      for (let i = bag.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [bag[i], bag[j]] = [bag[j], bag[i]];
+      }
+      if (bag.length > 1 && bag.at(-1) === last[colour]) {
+        [bag[0], bag[bag.length - 1]] = [bag[bag.length - 1], bag[0]];
+      }
+    }
+    return last[colour] = bag.pop();
+  };
+  const cinemaOriginals = new Map();
+  const copies = [];
+  const paint = (back, colour, design) => {
+    back.style.backgroundImage = 'url("' + new URL(colour + '-' + design + '.svg', assetBase).href + '")';
+    back.style.backgroundColor = colour === 'azul' ? '#7471db' : '#dd5322';
+  };
+  for (const card of document.querySelectorAll('a.cine-card[href]')) {
+    const href = new URL(card.getAttribute('href'), document.baseURI).pathname;
+    const colour = card.classList.contains('service-card') || /\/servicios(?:\/|$)/.test(href)
+      ? 'azul' : card.classList.contains('team-card') || /\/cine(?:\/|$)/.test(href) ? 'rojo' : null;
+    const back = card.querySelector('.cine-card-info');
+    if (!colour || !back) continue;
+    if (card.closest('[data-deck-copy]')) {
+      copies.push({ back, href, colour });
+      continue;
+    }
+    const design = nextDesign(colour);
+    if (card.closest('.cine-track')) cinemaOriginals.set(href, design);
+    paint(back, colour, design);
+  }
+  // Existing cinema carousel copies must match the originals at wrap points.
+  // Subsequent clones inherit the inline background from their original.
+  for (const { back, href, colour } of copies) {
+    paint(back, colour, cinemaOriginals.get(href) || nextDesign(colour));
+  }
+}
+
 const deckMotion = matchMedia('(prefers-reduced-motion: reduce)');
 
 for (const card of document.querySelectorAll('[data-flip]')) {
