@@ -21,7 +21,7 @@
   const cinemaOriginals = new Map();
   const copies = [];
   const paint = (back, colour, design) => {
-    back.style.backgroundImage = 'url("' + new URL(colour + '-' + design + '.svg', assetBase).href + '")';
+    back.style.backgroundImage = 'url("' + new URL(colour + '-' + design + '.webp', assetBase).href + '")';
     back.style.backgroundColor = colour === 'azul' ? '#7471db' : '#dd5322';
   };
   for (const card of document.querySelectorAll('a.cine-card[href]')) {

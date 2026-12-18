@@ -156,13 +156,13 @@ html {
 /* Fixed personal card backs; preserve the existing bio and flip styling. */
 .team-portrait-card[aria-describedby="bio-mario"] .cine-card-info {
   background-color: #dd5322;
-  background-image: url("assets/equipo/carta-mario.webp");
+  background-image: url("assets/equipo/carta-mario.webp?v=20261218-hq");
 }
 .team-portrait-card[aria-describedby="bio-javier"] .cine-card-info {
   background-color: #dd5322;
-  background-image: url("assets/equipo/carta-javi.webp");
+  background-image: url("assets/equipo/carta-javi.webp?v=20261218-hq");
 }
 .team-portrait-card[aria-describedby="bio-olaya"] .cine-card-info {
   background-color: #dd5322;
-  background-image: url("assets/equipo/carta-olaya.webp");
+  background-image: url("assets/equipo/carta-olaya.webp?v=20261218-hq");
 }
