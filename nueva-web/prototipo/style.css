@@ -256,3 +256,31 @@ dd { margin: .25rem 0 .9rem; white-space: pre-wrap; overflow-wrap: anywhere; }
 .hero .about-link:has(.about-chevron) { display: grid; justify-items: center; gap: .38rem; }
 .about-chevron { width: .48em; height: .48em; border: solid currentColor; border-width: 0 1px 1px 0; transform: rotate(45deg); }
 
+/* Desktop landing: original card-stack composition from the design mockup.
+   Narrow and mobile layouts retain the existing text links. */
+@media (min-width: 901px) {
+  .hero .reel-nav { inset-inline: max(3.75%, calc(var(--felt-window-inset) + .5rem)); }
+  .hero .reel-nav a[data-reel] {
+    position: relative;
+    display: block;
+    width: clamp(7rem, 12vw, 13rem);
+    aspect-ratio: 180 / 215;
+    padding: 0;
+    color: #fff;
+    font-size: clamp(.85rem, 1.25vw, 1.2rem);
+    font-weight: 600;
+    background-position: center;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+  }
+  .hero .reel-nav a[data-reel="cine"] { background-image: url("assets/landing-cine.svg"); }
+  .hero .reel-nav a[data-reel="servicios"] { background-image: url("assets/landing-servicios.svg"); }
+  .hero .reel-nav a[data-reel] > span {
+    position: absolute;
+    top: 48.37%;
+    left: 44.7%;
+    transform: translate(-50%, -50%);
+    text-shadow: 0 1px 2px #0005;
+    white-space: nowrap;
+  }
+}
