@@ -152,3 +152,17 @@ html {
 
 .team-bio { display: flex; flex-direction: column; align-items: center; gap: 3cqw; width: 100%; }
 .team-bio .cine-card-monogram { width: clamp(.9rem, 14cqw, 1.85rem); height: auto; aspect-ratio: 1.85 / 2.65; margin: 0; }
+
+/* Fixed personal card backs; preserve the existing bio and flip styling. */
+.team-portrait-card[aria-describedby="bio-mario"] .cine-card-info {
+  background-color: #dd5322;
+  background-image: url("assets/equipo/carta-mario.webp");
+}
+.team-portrait-card[aria-describedby="bio-javier"] .cine-card-info {
+  background-color: #dd5322;
+  background-image: url("assets/equipo/carta-javi.webp");
+}
+.team-portrait-card[aria-describedby="bio-olaya"] .cine-card-info {
+  background-color: #dd5322;
+  background-image: url("assets/equipo/carta-olaya.webp");
+}
