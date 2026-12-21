@@ -11,7 +11,7 @@ const projects = [
     id: 'tonos', slug: 'tonos', title: 'Tonos', poster: 'tonos.jpg', titleArt: 'tonos-titulo.webp',
     description: 'Athenea, una mujer con pavor a hablar y una sensibilidad musical especial se muda a Londres. Cuando más vulnerable se siente, su mejor amigo de la infancia reaparece y, sin querer, vuelve a hablar por ella, obligándola a elegir entre el silencio de siempre y reclamar su voz.',
     cast: 'Julio Peña, Coro Benavent, Adriana Cabrera, Sergio García',
-    directors: 'Coro Benavent', year: 2026, genre: 'Comedia dramática', status: 'En post-producción',
+    directors: 'Coro Benavent', year: 2027, genre: 'Comedia dramática', status: 'En post-producción',
     frames: ['tonos-frame.webp', 'tonos-detalle.webp', 'tonos-fondo.webp'],
     teaserStill: 'tonos-teaser.webp', producers: 'Garo Films · Skyeangel Productions · CANADA · La Mala Fama · Órdago Films',
   },
