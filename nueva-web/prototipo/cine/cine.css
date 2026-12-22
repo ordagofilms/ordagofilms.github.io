@@ -364,3 +364,19 @@
   max-height: none;
   object-fit: cover;
 }
+
+/* Art-directed portrait crops for film backgrounds on phones only. */
+@media (max-width: 700px) and (orientation: portrait) {
+  .project-background img[src*="/vigilia-frame.webp"] { object-position: 54% 50%; }
+  .project-background img[src*="/vigilia-detalle.webp"] { object-position: 57% 50%; }
+  .project-background img[src*="/tonos-frame.webp"] { object-position: 49% 50%; }
+  .project-background img[src*="/tonos-detalle.webp"] { object-position: 68% 50%; }
+  .project-background img[src*="/tonos-fondo.webp"] { object-position: 49% 50%; }
+  .project-background img[src*="/m-main.webp"] { object-position: 88% 50%; }
+  .project-background img[src*="/jaen-frame.webp"] { object-position: 52% 50%; }
+  .project-background img[src*="/jaen-detalle.webp"] { object-position: 21% 50%; }
+  .project-background img[src*="/ausencia-2.webp"] { object-position: 27% 50%; }
+  .project-background img[src*="/ausencia-3.webp"] { object-position: 61% 50%; }
+  .project-background img[src*="/ausencia-4.webp"] { object-position: 20% 50%; }
+  .project-background img[src*="/ana-fondo.jpg"] { object-position: 49% 50%; }
+}
