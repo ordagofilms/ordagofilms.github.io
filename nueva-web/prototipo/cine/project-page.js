@@ -118,7 +118,7 @@ if (project) {
   const [credits, description] = detail.querySelectorAll('p');
   document.title = project.title + ' · Órdago Films';
   heading.textContent = project.title;
-  heading.dataset.titleArt = project.id;
+  heading.setAttribute('data-title-art', project.id);
   const poster = projectPoster(project);
   poster.alt = 'Cartel de ' + project.title;
 
