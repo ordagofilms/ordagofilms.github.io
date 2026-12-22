@@ -143,9 +143,9 @@
   margin-top: calc(var(--flip-clearance) / -3);
   pointer-events: none;
   display: flex;
-  justify-content: flex-end;
+  justify-content: center;
   gap: .85rem;
-  padding: .25rem clamp(2rem, 20vw, 24rem) 1.25rem var(--gutter);
+  padding: .25rem var(--gutter) 1.25rem;
 }
 .cine-controls button {
   pointer-events: auto;

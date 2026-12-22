@@ -21,12 +21,11 @@
   const cinemaOriginals = new Map();
   const copies = [];
   const paint = (back, colour, design) => {
-    back.style.backgroundImage = 'url("' + new URL(colour + '-' + design + '.webp', assetBase).href + '")';
+    back.style.backgroundImage = 'url("' + new URL(colour + '-' + design + '.webp?v=20261222-clean', assetBase).href + '")';
     back.style.backgroundColor = colour === 'azul' ? '#7471db' : '#dd5322';
-    // The photography artwork has a 24 px white strip above its 924 px card.
-    // Crop only that strip, preserving the original pixels and the card layout.
-    back.style.backgroundSize = design === 'fotografia' ? '100% 102.5974%' : '100% 100%';
-    back.style.backgroundPosition = design === 'fotografia' ? 'center bottom' : 'center';
+    // The white strip has been cropped out of both photography assets.
+    back.style.backgroundSize = '100% 100%';
+    back.style.backgroundPosition = 'center';
     back.style.backgroundRepeat = 'no-repeat';
   };
   for (const card of document.querySelectorAll('a.cine-card[href]')) {
