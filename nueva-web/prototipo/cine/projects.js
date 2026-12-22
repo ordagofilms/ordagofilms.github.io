@@ -39,7 +39,7 @@ const projects = [
     frames: ['ausencia-2.webp', 'ausencia-3.webp', 'ausencia-4.webp'], teaserStill: 'ausencia-1.webp',
   },
   {
-    id: 'ana', slug: 'ana', title: 'ANA', poster: 'ana-ordago.jpg', year: 2025, duration: '11 min', genre: 'Documental',
+    id: 'ana', slug: 'ana', title: 'ANA', poster: 'ana-ordago.jpg', titleArt: 'ana-titulo.svg', year: 2025, duration: '11 min', genre: 'Documental',
     directors: 'Andrés Gese y Mario Martín',
     description: 'Ana Robisco es una joven de 24 años que trabaja de au pair en Italia. Después de una adolescencia difícil, le ha surgido la oportunidad de mandar su mensaje a través de la música.',
     frames: ['ana-fondo.jpg'],

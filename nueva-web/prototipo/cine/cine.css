@@ -380,3 +380,15 @@
   .project-background img[src*="/ausencia-4.webp"] { object-position: 20% 50%; }
   .project-background img[src*="/ana-fondo.jpg"] { object-position: 49% 50%; }
 }
+
+/* The poster wordmarks have different proportions; keep them legible without pushing the credits off screen. */
+.project-immersive .project-detail h1[data-title-art="m"] img { width: min(100%, 12rem); }
+.project-immersive .project-detail h1[data-title-art="jaen"] img { width: auto; height: auto; max-width: 100%; max-height: 13rem; }
+.project-immersive .project-detail h1[data-title-art="vigilia"] img { width: min(100%, 20rem); }
+.project-immersive .project-detail h1[data-title-art="ana"] img { width: min(100%, 16rem); }
+@media (max-width: 700px) {
+  .project-immersive .project-detail h1[data-title-art="m"] img { width: min(100%, 8rem); }
+  .project-immersive .project-detail h1[data-title-art="jaen"] img { max-height: 9.5rem; }
+  .project-immersive .project-detail h1[data-title-art="vigilia"] img { width: min(100%, 13rem); }
+  .project-immersive .project-detail h1[data-title-art="ana"] img { width: min(100%, 11rem); }
+}
