@@ -2,7 +2,7 @@
 const posterTitleCrops = {
   m: { reference: [905, 1280], rect: [510, 200, 358, 227], colour: [235, 184, 159], kind: 'salmon', components: 2 },
   ausencia: { reference: [999, 1414], rect: [96, 130, 808, 226], colour: [247, 244, 235], kind: 'cream' },
-  jaen: { reference: [774, 1098], rect: [209, 66, 355, 404], colour: [240, 214, 108], kind: 'purple' }
+  jaen: { reference: [774, 1098], rect: [209, 66, 355, 418], colour: [240, 214, 108], kind: 'purple', repairJ: true }
 };
 
 async function extractPosterTitle(poster, crop) {
@@ -38,6 +38,8 @@ async function extractPosterTitle(poster, crop) {
       a = clamp((140 - g) / 95) * clamp((b - g - 6) / 24);
       const px = i % w + x, py = Math.floor(i / w) + y;
       if (py > 436 && (px < 260 || px > 385)) a = 0;
+      // Below the join, the poster contains hair and a fascinator, not clean lettering.
+      if (crop.repairJ && py >= 454) a = 0;
     }
     alpha[i] = a;
   }
@@ -95,6 +97,28 @@ async function extractPosterTitle(poster, crop) {
   }
   if (right <= left || bottom <= top) throw new Error('Empty poster title');
   context.putImageData(pixels, 0, 0);
+  if (crop.repairJ) {
+    // Restore only the obscured lower curl of the capital J. Coordinates are
+    // in the original poster's 774 x 1098 reference space.
+    context.save();
+    context.translate(-x, -y);
+    context.beginPath();
+    context.rect(260, 453.5, 85, 32);
+    context.clip();
+    context.fillStyle = 'rgb(' + crop.colour.join(',') + ')';
+    context.beginPath();
+    context.moveTo(275.6, 441);
+    context.bezierCurveTo(271.6, 454.8, 278.5, 466.6, 291.8, 470.6);
+    context.bezierCurveTo(309.8, 476.3, 328.9, 461.0, 339.0, 433.0);
+    context.lineTo(327.9, 431.0);
+    context.bezierCurveTo(322.5, 450.5, 312.4, 461.7, 300.5, 464.0);
+    context.bezierCurveTo(290.2, 466.1, 281.0, 456.4, 283.0, 441.0);
+    context.closePath();
+    context.fill();
+    context.restore();
+    // Include the restored descender in the tight title bounds.
+    bottom = Math.max(bottom, 475 - y);
+  }
   const result = document.createElement('canvas');
   result.width = right - left + 5; result.height = bottom - top + 5;
   result.getContext('2d').drawImage(canvas, 2 - left, 2 - top);
