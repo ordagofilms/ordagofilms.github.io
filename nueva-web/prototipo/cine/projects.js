@@ -18,7 +18,7 @@ const projects = [
   {
     id: 'm', slug: 'm', title: 'M.', poster: 'm-cartel-20261222-hq.webp',
     description: 'Marina tiene un trabajo que le gusta y una vida estable con Javi. Al quedarse embarazada, revive el dolor de haber perdido a su madre a los quince años. ¿De verdad quiere ser madre? ¿Y si la historia se repite?',
-    year: 2026, duration: '16 min', directors: 'Paula Cruz', status: 'En distribución',
+    year: 2027, duration: '16 min', directors: 'Paula Cruz', status: 'En distribución',
     cast: 'Carmen Orellana, Antonio Dechent, Ángel Benítez y Beatriz Peña',
     producers: 'Aquí y Allí Films, La Mirada Oblicua, EFD Studios y Órdago Films',
     frames: ['m-main.webp?v=2'], teaserStill: 'm-2.webp?v=2',
@@ -26,7 +26,7 @@ const projects = [
   {
     id: 'jaen', slug: 'quien-se-casa-en-julio-en-jaen', title: '¿Quién se casa en julio en Jaén?', poster: 'jaen.jpg',
     description: 'Dos amigas de ciudad viajan a un pequeño pueblo de Jaén para asistir a una boda. Durante el trayecto, un posible embarazo y una infidelidad desatan una serie de tensiones y reproches que pondrán a prueba su amistad antes de llegar al altar.',
-    titleArt: 'jaen-titulo.svg', year: 2026, duration: '11 min', genre: 'Comedia', status: 'En distribución (MMS)',
+    titleArt: 'jaen-titulo.svg', year: 2027, duration: '11 min', genre: 'Comedia', status: 'En distribución (MMS)',
     cast: 'Alba Tojeiro, Delia Postigo',
     directors: 'Anna Caritg', producers: 'Anna Caritg · Órdago Films · EYDDOS',
     frames: ['jaen-frame.webp', 'jaen-detalle.webp'], teaserStill: 'jaen-teaser.webp',
